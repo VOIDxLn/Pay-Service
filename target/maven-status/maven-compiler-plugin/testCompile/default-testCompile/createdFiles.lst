@@ -1,0 +1,14 @@
+com\ecommerce\payments\application\service\OrderServiceTest$CancelOrder.class
+com\ecommerce\payments\infrastructure\config\TestRedisConfig$1.class
+com\ecommerce\payments\infrastructure\adapter\in\rest\OrderControllerIT$CancelOrder.class
+com\ecommerce\payments\application\service\PaymentServiceTest.class
+com\ecommerce\payments\application\service\OrderServiceTest.class
+com\ecommerce\payments\infrastructure\config\TestRedisConfig.class
+com\ecommerce\payments\application\service\OrderServiceTest$GetOrder.class
+com\ecommerce\payments\infrastructure\adapter\in\rest\OrderControllerIT$CreateOrder.class
+com\ecommerce\payments\infrastructure\adapter\in\rest\OrderControllerIT$GetOrder.class
+com\ecommerce\payments\infrastructure\adapter\in\rest\OrderControllerIT.class
+com\ecommerce\payments\application\service\OrderServiceTest$CreateOrder.class
+com\ecommerce\payments\infrastructure\config\TestRedisConfig$2.class
+com\ecommerce\payments\application\service\PaymentServiceTest$InitiatePayment.class
+com\ecommerce\payments\application\service\PaymentServiceTest$GetPayment.class

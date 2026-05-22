@@ -1,0 +1,38 @@
+# application-test.yml — Test profile (used by Testcontainers integration tests)
+# PostgreSQL and RabbitMQ are provided by Testcontainers @ServiceConnection
+# Redis is disabled to avoid requiring a real Redis in CI
+
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  # Use in-memory H2 is NOT compatible with PostgreSQL dialect
+  # Testcontainers provides real PostgreSQL via @ServiceConnection
+  flyway:
+    enabled: true
+
+# Disable circuit breaker in tests for predictable behavior
+resilience4j:
+  circuitbreaker:
+    instances:
+      payment-gateway:
+        sliding-window-size: 100
+        failure-rate-threshold: 100
+  retry:
+    instances:
+      payment-gateway:
+        max-attempts: 1
+
+app:
+  payment:
+    gateway-simulate-delay-ms: 0
+    gateway-failure-rate: 0.0
+    reservation-ttl-minutes: 15
+  scheduler:
+    expiration-cron: "0 0 3 * * *"
+
+logging:
+  level:
+    com.ecommerce.payments: WARN
+    org.springframework: WARN

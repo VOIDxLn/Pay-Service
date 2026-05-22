@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.ecommerce.payments.application.service.OrderServiceTest$CancelOrder
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.547 s -- in com.ecommerce.payments.application.service.OrderServiceTest$CancelOrder
